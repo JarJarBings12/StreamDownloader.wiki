@@ -1,1 +1,1 @@
-[Download Stolo](https://onedrive.live.com/?id=A832035584FD1E9B%2149657&cid=A832035584FD1E9B) on OneDrive
+[Download Stolo](http://bit.ly/1U6G6vV) on OneDrive
