@@ -1,4 +1,4 @@
 Release
 
-[Stolo 1.1](https://onedrive.live.com/redir?resid=A832035584FD1E9B!51732&authkey=!AOAgOudezxAE7D4&ithint=file%2czip)
+[Stolo 1.1](https://onedrive.live.com/redir?resid=A832035584FD1E9B!51732&authkey=!AOAgOudezxAE7D4&ithint=file%2czip) <br />
 [Stolo 1.0](https://onedrive.live.com/redir?resid=A832035584FD1E9B!49979&authkey=!AHl_QwEF_kLd1UY&ithint=file%2czip)
